@@ -1,0 +1,98 @@
+/*
+ * Custom board: Elecrow ESP32-S3 3.5" IPS 320x480 (DLE06235B) — ST77922 QSPI
+ * Format: ESP32_Display_Panel v1.x (file version 1.2.0)
+ *
+ * After updating: run instalar_placa.bat (copies to Arduino library folder)
+ */
+#pragma once
+
+// *INDENT-OFF*
+
+#define ESP_PANEL_BOARD_DEFAULT_USE_CUSTOM (1)
+
+#if ESP_PANEL_BOARD_DEFAULT_USE_CUSTOM
+
+#define ESP_PANEL_BOARD_NAME                "Elecrow:DLE06235B"
+#define ESP_PANEL_BOARD_WIDTH               (320)
+#define ESP_PANEL_BOARD_HEIGHT              (480)
+
+#define ESP_PANEL_BOARD_USE_LCD             (1)
+
+#if ESP_PANEL_BOARD_USE_LCD
+
+#define ESP_PANEL_BOARD_LCD_CONTROLLER      ST77922
+#define ESP_PANEL_BOARD_LCD_BUS_TYPE        (ESP_PANEL_BUS_TYPE_QSPI)
+
+#if (ESP_PANEL_BOARD_LCD_BUS_TYPE == ESP_PANEL_BUS_TYPE_SPI) || \
+    (ESP_PANEL_BOARD_LCD_BUS_TYPE == ESP_PANEL_BUS_TYPE_QSPI)
+#define ESP_PANEL_BOARD_LCD_BUS_SKIP_INIT_HOST (0)
+#endif
+
+#if ESP_PANEL_BOARD_LCD_BUS_TYPE == ESP_PANEL_BUS_TYPE_QSPI
+
+#define ESP_PANEL_BOARD_LCD_QSPI_HOST_ID        (1)
+#if !ESP_PANEL_BOARD_LCD_BUS_SKIP_INIT_HOST
+#define ESP_PANEL_BOARD_LCD_QSPI_IO_SCK         (12)
+#define ESP_PANEL_BOARD_LCD_QSPI_IO_DATA0       (11)
+#define ESP_PANEL_BOARD_LCD_QSPI_IO_DATA1       (13)
+#define ESP_PANEL_BOARD_LCD_QSPI_IO_DATA2       (14)
+#define ESP_PANEL_BOARD_LCD_QSPI_IO_DATA3       (9)
+#endif
+#define ESP_PANEL_BOARD_LCD_QSPI_IO_CS          (10)
+#define ESP_PANEL_BOARD_LCD_QSPI_MODE           (0)
+#define ESP_PANEL_BOARD_LCD_QSPI_CLK_HZ         (40 * 1000 * 1000)
+#define ESP_PANEL_BOARD_LCD_QSPI_CMD_BITS       (32)
+#define ESP_PANEL_BOARD_LCD_QSPI_PARAM_BITS     (8)
+
+#endif // QSPI
+
+#define ESP_PANEL_BOARD_LCD_COLOR_BITS          (ESP_PANEL_LCD_COLOR_BITS_RGB565)
+#define ESP_PANEL_BOARD_LCD_COLOR_BGR_ORDER     (0)
+#define ESP_PANEL_BOARD_LCD_COLOR_INEVRT_BIT    (0)
+
+#define ESP_PANEL_BOARD_LCD_SWAP_XY             (0)
+#define ESP_PANEL_BOARD_LCD_MIRROR_X            (0)
+#define ESP_PANEL_BOARD_LCD_MIRROR_Y            (0)
+#define ESP_PANEL_BOARD_LCD_GAP_X               (0)
+#define ESP_PANEL_BOARD_LCD_GAP_Y               (0)
+
+#define ESP_PANEL_BOARD_LCD_RST_IO              (-1)
+#define ESP_PANEL_BOARD_LCD_RST_LEVEL           (0)
+
+#endif // ESP_PANEL_BOARD_USE_LCD
+
+#define ESP_PANEL_BOARD_USE_TOUCH               (0)
+
+#define ESP_PANEL_BOARD_USE_BACKLIGHT           (1)
+
+#if ESP_PANEL_BOARD_USE_BACKLIGHT
+
+#define ESP_PANEL_BOARD_BACKLIGHT_TYPE          (ESP_PANEL_BACKLIGHT_TYPE_SWITCH_GPIO)
+#define ESP_PANEL_BOARD_BACKLIGHT_IO            (41)
+#define ESP_PANEL_BOARD_BACKLIGHT_ON_LEVEL      (1)
+#define ESP_PANEL_BOARD_BACKLIGHT_IDLE_OFF      (0)
+
+#define ESP_PANEL_BOARD_BACKLIGHT_PRE_BEGIN_FUNCTION(p) \
+    { \
+        pinMode(41, OUTPUT); \
+        digitalWrite(41, HIGH); \
+    }
+
+#define ESP_PANEL_BOARD_BACKLIGHT_POST_BEGIN_FUNCTION(p) \
+    { \
+        if (p) { \
+            (p)->on(); \
+        } \
+        pinMode(41, OUTPUT); \
+        digitalWrite(41, HIGH); \
+    }
+
+#endif // ESP_PANEL_BOARD_USE_BACKLIGHT
+
+#define ESP_PANEL_BOARD_CUSTOM_FILE_VERSION_MAJOR 1
+#define ESP_PANEL_BOARD_CUSTOM_FILE_VERSION_MINOR 2
+#define ESP_PANEL_BOARD_CUSTOM_FILE_VERSION_PATCH 0
+
+#endif // ESP_PANEL_BOARD_DEFAULT_USE_CUSTOM
+
+// *INDENT-ON*

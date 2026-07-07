@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F4F4"
+    tools:context="ram.witerm.ConfigurarDisplayActivity">
+
+    <TextView
+        android:layout_marginTop="13dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="10dp"
+        android:textAppearance="?android:attr/textAppearanceLarge"
+        android:text="Configuração Display"
+        android:id="@+id/activity_configurar_display_textView3"
+        android:textColor="@android:color/black"
+        android:textStyle="bold"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true" />
+
+
+    <RadioGroup
+        android:id="@+id/activity_configurar_RadioGroupModo"
+        android:layout_below="@+id/activity_configurar_display_textView3"
+        android:orientation="horizontal"
+        android:layout_marginRight="30dp"
+        android:layout_marginLeft="30dp"
+        android:gravity="center_horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+
+            <RadioButton
+                android:id="@+id/activity_configurar_display_radioButtonModo1"
+                android:layout_weight="1"
+                android:layout_width="wrap_content"
+                android:text="Modo 1"
+                android:layout_height="wrap_content" />
+
+            <RadioButton
+                android:id="@+id/activity_configurar_display_radioButtonModo2"
+
+                android:layout_width="wrap_content"
+                android:text="Modo 2"
+                android:layout_height="wrap_content" />
+
+
+
+
+    </RadioGroup>
+
+
+
+
+    <ImageView
+        android:id="@+id/activity_configurar_display_modoImageview"
+        android:layout_marginTop="10dp"
+        android:layout_below="@+id/activity_configurar_RadioGroupModo"
+        android:src="@drawable/displaymodo1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+
+    <RadioGroup
+        android:layout_marginTop="20dp"
+        android:id="@+id/activity_configurar_RadioGroupOrientacao"
+        android:orientation="horizontal"
+        android:layout_marginLeft="30dp"
+        android:layout_marginRight="30dp"
+        android:layout_below="@+id/activity_configurar_display_modoImageview"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+
+
+            <RadioButton
+                android:id="@+id/activity_configurar_display_radioButtonOrientacaoVertical"
+                android:layout_weight="1"
+                android:layout_width="0dp"
+                android:text="Vertical(20x4)"
+                android:layout_height="wrap_content" />
+
+            <RadioButton
+                android:id="@+id/activity_configurar_display_radioButtonOrientacaoHorizontal"
+                android:layout_weight="1"
+                android:layout_width="0dp"
+                android:text="Horizontal (40x4)"
+                android:layout_height="wrap_content" />
+
+
+    </RadioGroup>
+
+
+
+
+    <ImageView
+        android:id="@+id/activity_configurar_display_orientacaoImageview"
+        android:layout_marginTop="10dp"
+        android:layout_above="@+id/activity_configurar_display_button"
+        android:layout_below="@+id/activity_configurar_RadioGroupOrientacao"
+        android:src="@drawable/displayvertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="SALVAR"
+        android:id="@+id/activity_configurar_display_button"
+        style="@style/ImageButtonWillTech"
+        android:layout_marginTop="10dp"
+
+        android:textColor="#555555"
+        android:layout_alignParentBottom="true"
+        />
+
+
+
+</RelativeLayout>

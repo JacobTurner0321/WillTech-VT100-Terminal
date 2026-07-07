@@ -1,0 +1,74 @@
+================================================================================
+  WillTech — Firmware v2.7.0 (ENTREGA COMPLETA)
+================================================================================
+
+ANTES DE ABRIR O ARDUINO IDE — LEIA ISTO
+----------------------------------------
+
+1) EXTRAIA O ZIP INTEIRO para um caminho CURTO, por exemplo:
+
+      C:\WillTech\esp32_willtech_terminal\
+
+   NÃO use pastas longas como:
+      E:\#2.9. PROJETO WILLTECH\...\WillTech_Firmware_v26\
+
+   Caminhos longos causam o erro:
+      board_config.h: No such file or directory
+
+2) Dentro da pasta esp32_willtech_terminal\ devem existir TODOS estes arquivos:
+
+      esp32_willtech_terminal.ino
+      board_config.h
+      app_config.cpp / app_config.h
+      display_hal.cpp / display_hal.h
+      terminal_display.cpp / terminal_display.h
+      vt100_protocol.cpp / vt100_protocol.h
+      network_manager.cpp / network_manager.h
+      barcode_reader.cpp / barcode_reader.h
+      ui_terminal.cpp / ui_terminal.h
+      ui_config.cpp / ui_config.h
+      ui_multitap_keyboard.cpp / ui_multitap_keyboard.h
+      multitap_engine.cpp / multitap_engine.h
+      logo_willtech.h
+      esp_panel_board_custom_conf.h
+      esp_panel_drivers_conf.h
+      lv_conf.h
+      build_opt.h
+      INSTALAR.txt
+
+   Se faltar algum arquivo, o projeto NÃO compila.
+
+3) Abra o arquivo:
+      C:\WillTech\esp32_willtech_terminal\esp32_willtech_terminal.ino
+
+   (Arquivo → Abrir — selecione a PASTA inteira, não copie só o .ino)
+
+4) Siga o manual passo a passo em:  INSTALAR.txt
+
+5) Execute uma vez:  instalar_placa.bat
+   (copia esp_panel_board_custom_conf.h + esp_panel_drivers_conf.h
+    para a biblioteca ESP32_Display_Panel — OBRIGATORIO para a tela ligar)
+
+6) Placa no Arduino IDE:  ESP32S3 Dev Module  (NÃO use Ozobot ou outra placa)
+
+7) Bibliotecas obrigatórias (ESP32 core 3.x):
+      lvgl 8.3.11  (NÃO use 9.x)
+      ESP32_Display_Panel 1.0.x
+      ESP32_IO_Expander
+      esp-lib-utils
+
+8) Ao ligar a placa, a tela deve piscar BRANCA por um instante (teste de
+   display) e depois mostrar a interface WillTech.
+
+   Se continuar preta, abra Monitor Serial 115200 e envie a saida completa.
+
+================================================================================
+  O que está nesta versão 2.7.0
+================================================================================
+  - Correcao display preto (driver ST77922 + LVGL QSPI oficial)
+  - Layout VERTICAL (retrato 320×480)
+  - Logo WillTech oficial no topo
+  - Teclado sem botão SCAN (leitor usa botão físico)
+  - Senha config: 123456 (long-press logo ~1,2s)
+
+================================================================================

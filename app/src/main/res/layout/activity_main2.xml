@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#f5f3f6"
+    tools:context="ram.witerm.Main2Activity">
+
+
+
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:orientation="vertical"
+        android:layout_height="match_parent"
+        android:layout_marginBottom="35dp"
+        >
+
+
+        <EditText
+            android:id="@+id/activity_main_display2"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight=".35"
+            android:inputType="textMultiLine"
+            android:cursorVisible="true"
+            android:textCursorDrawable="@drawable/cursor_color"
+            android:layout_marginLeft="5dp"
+            android:layout_marginRight="5dp"
+            android:paddingLeft="12dp"
+            android:paddingTop="5dp"
+            android:paddingBottom="5dp"
+
+            android:clickable="false"
+            android:background="#e7e5e8"
+            android:letterSpacing="0.3"
+
+            android:textSize="18sp"
+            android:gravity="top|left"
+            />
+
+        <Button
+            android:id="@+id/main2scanButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Scan"
+            android:layout_marginLeft="5dp"
+            android:layout_marginRight="5dp"
+            android:textAllCaps="true"
+            android:textColor="#555555"
+            android:background="@color/willtech_color"
+
+            />
+
+
+        <android.support.v7.widget.RecyclerView
+            android:id="@+id/keyboardRecyclerViewH"
+            android:layout_weight="1"
+            android:background="#efefef"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"></android.support.v7.widget.RecyclerView>
+
+
+    </LinearLayout>
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="35dp"
+        android:id="@+id/llBarraStatus2"
+        android:background="#f5f3f6"
+        android:layout_alignParentBottom="true"
+        android:gravity="center_vertical"
+        android:paddingLeft="12dp"
+        tools:layout_editor_absoluteY="0dp"
+        tools:layout_editor_absoluteX="8dp">
+
+        <RelativeLayout
+            android:id="@+id/versionTab2"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center_vertical"
+            android:paddingRight="12dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textAppearance="?android:attr/textAppearanceMedium"
+                android:text="127.0.0.1:8081"
+                android:id="@+id/txServidorPorta2"
+                android:textColor="#7E7E7E"
+                android:layout_alignBaseline="@+id/textView22"
+                android:layout_alignBottom="@+id/textView22"
+                android:layout_alignParentLeft="true"
+                android:layout_alignParentStart="true" />
+
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:id="@+id/imLogo2"
+                android:layout_alignParentTop="true"
+                android:src="@drawable/superbyte_sistemas1"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="5dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textAppearance="?android:attr/textAppearanceMedium"
+                android:text="Versão 3.1"
+                android:id="@+id/textView22"
+                android:layout_centerVertical="true"
+                android:textColor="#7E7E7E"
+                android:layout_alignParentRight="true"
+
+                />
+        </RelativeLayout>
+    </LinearLayout>
+
+</RelativeLayout>

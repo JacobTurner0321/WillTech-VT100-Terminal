@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    >
+
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="30dp">
+
+
+        <EditText
+            android:id="@+id/ipedittext1"
+            android:layout_weight="1"
+            android:layout_width="0dp"
+            android:inputType="number|numberDecimal"
+            android:digits="0123456789."
+            android:gravity="center_horizontal"
+            android:textSize="13sp"
+            android:layout_height="match_parent" />
+
+        <RelativeLayout
+            android:layout_weight=".1"
+            android:layout_width="0dp"
+            android:layout_height="match_parent">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="."
+                android:gravity="center_horizontal"
+                android:layout_alignParentBottom="true"
+                />
+
+        </RelativeLayout>
+
+        <EditText
+            android:id="@+id/ipedittext2"
+            android:layout_weight="1"
+            android:inputType="number|numberDecimal"
+            android:digits="0123456789."
+            android:gravity="center_horizontal"
+            android:textSize="13sp"
+            android:layout_width="0dp"
+            android:layout_height="match_parent" />
+
+
+        <RelativeLayout
+            android:layout_weight=".1"
+            android:layout_width="0dp"
+            android:layout_height="match_parent">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="."
+                android:gravity="center_horizontal"
+                android:layout_alignParentBottom="true"
+                />
+
+        </RelativeLayout>
+
+
+
+        <EditText
+            android:id="@+id/ipedittext3"
+            android:layout_weight="1"
+            android:gravity="center_horizontal"
+            android:textSize="13sp"
+            android:inputType="number|numberDecimal"
+            android:digits="0123456789."
+            android:layout_width="0dp"
+            android:layout_height="match_parent" />
+
+
+        <RelativeLayout
+            android:layout_weight=".1"
+            android:layout_width="0dp"
+            android:layout_height="match_parent">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="."
+                android:gravity="center_horizontal"
+                android:layout_alignParentBottom="true"
+                />
+
+        </RelativeLayout>
+
+
+
+        <EditText
+            android:id="@+id/ipedittext4"
+            android:layout_weight="1"
+            android:layout_width="0dp"
+            android:inputType="number|numberDecimal"
+            android:digits="0123456789."
+            android:gravity="center_horizontal"
+            android:textSize="13sp"
+            android:layout_height="match_parent" />
+
+
+    </LinearLayout>
+
+
+</LinearLayout>

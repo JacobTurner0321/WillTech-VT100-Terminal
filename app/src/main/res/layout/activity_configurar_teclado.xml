@@ -1,0 +1,479 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context="ram.witerm.ConfigurarTecladoActivity">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+
+        <RelativeLayout
+
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+
+            android:layout_marginLeft="15dp"
+            android:layout_marginTop="0dp"
+            android:layout_marginRight="15dp"
+            android:layout_marginBottom="15dp">
+
+            <TextView
+                android:layout_marginTop="13dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textAppearance="?android:attr/textAppearanceLarge"
+                android:text="Configurações Teclado"
+                android:id="@+id/textView3"
+                android:textColor="@android:color/black"
+                android:textStyle="bold"
+                android:layout_alignParentTop="true"
+                android:layout_centerHorizontal="true" />
+
+            <TextView
+                android:id="@+id/textviewTeclas"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Teclas Configuráveis:"
+                android:textColor="@android:color/black"
+                android:layout_marginTop="20dp"
+                android:textAppearance="?android:attr/textAppearanceLarge"
+                android:layout_below="@+id/textView3"
+                />
+
+
+
+            <LinearLayout
+                android:id="@+id/llF"
+                android:layout_marginTop="15dp"
+                android:layout_marginBottom="10dp"
+                android:orientation="horizontal"
+                android:layout_below="@+id/textviewTeclas"
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <RelativeLayout
+                    android:layout_weight="1"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent">
+
+                    <EditText
+                        android:id="@+id/textViewF1"
+                        android:layout_width="match_parent"
+                        android:layout_height="40dp"
+                        android:text="F1"
+                        android:layout_marginLeft="15dp"
+                        android:layout_marginRight="15dp"
+                        android:gravity="center"
+                        android:background="@drawable/border"
+                        />
+
+                    <EditText
+                        android:id="@+id/activity_configurar_f1Edittext"
+                        android:layout_marginTop="5dp"
+                        android:layout_marginLeft="15dp"
+                        android:layout_marginRight="15dp"
+                        android:gravity="center"
+                        android:inputType="number"
+
+                        android:background="@drawable/border"
+                        android:layout_below="@id/textViewF1"
+                        android:layout_width="match_parent"
+                        android:layout_height="40dp" />
+
+                    <TextView
+                        android:id="@+id/activity_configurar_f1Textview"
+                        android:layout_below="@+id/activity_configurar_f1Edittext"
+                        android:layout_width="match_parent"
+                        android:text=""
+                        android:layout_centerHorizontal="true"
+                        android:gravity="center_horizontal"
+                        android:layout_height="30dp" />
+
+
+
+                </RelativeLayout>
+
+                <RelativeLayout
+                    android:layout_weight="1"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent">
+
+                    <EditText
+                        android:id="@+id/textViewF2"
+                        android:layout_width="match_parent"
+                        android:layout_height="40dp"
+                        android:text="F2"
+                        android:layout_marginLeft="15dp"
+                        android:layout_marginRight="15dp"
+                        android:gravity="center"
+                        android:background="@drawable/border"
+                        />
+
+                    <EditText
+                        android:id="@+id/activity_configurar_f2Edittext"
+                        android:layout_marginTop="5dp"
+                        android:layout_marginLeft="15dp"
+                        android:layout_marginRight="15dp"
+                        android:gravity="center"
+                        android:inputType="number"
+                        android:background="@drawable/border"
+                        android:layout_below="@id/textViewF2"
+                        android:layout_width="match_parent"
+                        android:layout_height="40dp" />
+
+                    <TextView
+                        android:id="@+id/activity_configurar_f2Textview"
+                        android:layout_below="@+id/activity_configurar_f2Edittext"
+                        android:layout_width="match_parent"
+                        android:text=""
+                        android:layout_centerHorizontal="true"
+                        android:gravity="center_horizontal"
+                        android:layout_height="30dp" />
+
+                </RelativeLayout>
+                <RelativeLayout
+                    android:layout_weight="1"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent">
+
+                    <EditText
+                        android:id="@+id/textViewF3"
+                        android:layout_width="match_parent"
+                        android:layout_height="40dp"
+                        android:text="F3"
+                        android:layout_marginLeft="15dp"
+                        android:layout_marginRight="15dp"
+                        android:gravity="center"
+                        android:background="@drawable/border"
+                        />
+
+                    <EditText
+                        android:id="@+id/activity_configurar_f3Edittext"
+                        android:layout_marginTop="5dp"
+                        android:layout_marginLeft="15dp"
+                        android:layout_marginRight="15dp"
+                        android:gravity="center"
+                        android:inputType="number"
+                        android:background="@drawable/border"
+                        android:layout_below="@id/textViewF3"
+                        android:layout_width="match_parent"
+                        android:layout_height="40dp" />
+
+                    <TextView
+                        android:id="@+id/activity_configurar_f3Textview"
+                        android:layout_below="@+id/activity_configurar_f3Edittext"
+                        android:layout_width="match_parent"
+                        android:text=""
+                        android:layout_centerHorizontal="true"
+                        android:gravity="center_horizontal"
+                        android:layout_height="30dp" />
+
+                </RelativeLayout>
+                <RelativeLayout
+                    android:layout_weight="1"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent">
+
+                    <EditText
+                        android:id="@+id/textViewF4"
+                        android:layout_width="match_parent"
+                        android:layout_height="40dp"
+                        android:text="F4"
+                        android:layout_marginLeft="15dp"
+                        android:layout_marginRight="15dp"
+                        android:gravity="center"
+                        android:background="@drawable/border"
+                        />
+
+                    <EditText
+                        android:id="@+id/activity_configurar_f4Edittext"
+                        android:layout_marginTop="5dp"
+                        android:layout_marginLeft="15dp"
+                        android:layout_marginRight="15dp"
+                        android:gravity="center"
+                        android:inputType="number"
+                        android:background="@drawable/border"
+                        android:layout_below="@id/textViewF4"
+                        android:layout_width="match_parent"
+                        android:layout_height="40dp" />
+
+                    <TextView
+                        android:id="@+id/activity_configurar_f4Textview"
+                        android:layout_below="@+id/activity_configurar_f4Edittext"
+                        android:layout_width="match_parent"
+                        android:text=""
+                        android:layout_centerHorizontal="true"
+                        android:gravity="center_horizontal"
+                        android:layout_height="30dp" />
+
+                </RelativeLayout>
+
+
+
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/llF2"
+                android:layout_marginTop="15dp"
+                android:layout_marginBottom="10dp"
+                android:orientation="horizontal"
+                android:layout_below="@+id/llF"
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <RelativeLayout
+                    android:layout_weight="1"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent">
+
+                    <EditText
+                        android:id="@+id/textViewF5"
+                        android:layout_width="match_parent"
+                        android:layout_height="40dp"
+                        android:text="F5"
+                        android:layout_marginLeft="15dp"
+                        android:layout_marginRight="15dp"
+                        android:gravity="center"
+                        android:background="@drawable/border"
+                        />
+
+                    <EditText
+                        android:id="@+id/activity_configurar_f5Edittext"
+                        android:layout_marginTop="5dp"
+                        android:layout_marginLeft="15dp"
+                        android:layout_marginRight="15dp"
+                        android:gravity="center"
+                        android:inputType="number"
+
+                        android:background="@drawable/border"
+                        android:layout_below="@id/textViewF5"
+                        android:layout_width="match_parent"
+                        android:layout_height="40dp" />
+
+                    <TextView
+                        android:id="@+id/activity_configurar_f5Textview"
+                        android:layout_below="@+id/activity_configurar_f5Edittext"
+                        android:layout_width="match_parent"
+                        android:text=""
+                        android:layout_centerHorizontal="true"
+                        android:gravity="center_horizontal"
+                        android:layout_height="30dp" />
+
+
+
+                </RelativeLayout>
+
+                <RelativeLayout
+                    android:layout_weight="1"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent">
+
+                    <EditText
+                        android:id="@+id/textViewF6"
+                        android:layout_width="match_parent"
+                        android:layout_height="40dp"
+                        android:text="F6"
+                        android:layout_marginLeft="15dp"
+                        android:layout_marginRight="15dp"
+                        android:gravity="center"
+                        android:background="@drawable/border"
+                        />
+
+                    <EditText
+                        android:id="@+id/activity_configurar_f6Edittext"
+                        android:layout_marginTop="5dp"
+                        android:layout_marginLeft="15dp"
+                        android:layout_marginRight="15dp"
+                        android:gravity="center"
+                        android:inputType="number"
+                        android:background="@drawable/border"
+                        android:layout_below="@id/textViewF6"
+                        android:layout_width="match_parent"
+                        android:layout_height="40dp" />
+
+                    <TextView
+                        android:id="@+id/activity_configurar_f6Textview"
+                        android:layout_below="@+id/activity_configurar_f6Edittext"
+                        android:layout_width="match_parent"
+                        android:text=""
+                        android:layout_centerHorizontal="true"
+                        android:gravity="center_horizontal"
+                        android:layout_height="30dp" />
+
+                </RelativeLayout>
+
+                <LinearLayout
+                    android:orientation="vertical"
+                    android:layout_weight="2"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="0dp"
+                        android:layout_weight="1"
+                        android:text="DEL(CHAR)"
+                        android:textSize="18sp"
+                        android:textColor="#000000"
+                        android:gravity="center"
+                        />
+
+                    <RadioGroup
+                        android:gravity="center"
+                        android:orientation="vertical"
+                        android:layout_weight="2"
+                        android:layout_width="match_parent"
+                        android:layout_height="0dp">
+
+                        <RadioButton
+                            android:id="@+id/radioButton1"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Char(27)   "
+                            />
+
+                        <RadioButton
+                            android:id="@+id/radioB2"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Char(127)"
+                            />
+
+                    </RadioGroup>
+                    <RelativeLayout
+                        android:layout_weight="1"
+                        android:layout_width="match_parent"
+                        android:layout_height="0dp"></RelativeLayout>
+
+                </LinearLayout>
+
+
+
+
+            </LinearLayout>
+
+
+            <Button
+                android:id="@+id/salvarTeclasButton"
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/llF2"
+                android:layout_marginTop="15dp"
+                android:text="Salvar Teclas"
+                android:textColor="#555555"
+                style="@style/ImageButtonWillTech"
+                />
+
+
+            <TextView
+                android:id="@+id/textviewTeclado"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Configurar Teclado:"
+                android:textColor="@android:color/black"
+                android:layout_marginTop="20dp"
+                android:textAppearance="?android:attr/textAppearanceLarge"
+                android:layout_below="@+id/salvarTeclasButton"
+                />
+
+            <LinearLayout
+                android:id="@+id/buttonsConfig"
+                android:layout_below="@+id/textviewTeclado"
+                android:orientation="horizontal"
+                android:layout_marginTop="10dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <Button
+                    android:id="@+id/configKVButton"
+                    android:layout_weight="1"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="Teclado Vertical"
+                    android:textColor="#555555"
+                    android:layout_marginRight="5dp"
+                    style="@style/ImageButtonWillTech"
+                    />
+
+                <Button
+                    android:id="@+id/configKHButton"
+                    android:layout_weight="1"
+                    android:layout_width="0dp"
+                    android:layout_marginLeft="5dp"
+                    android:layout_height="wrap_content"
+                    android:text="Teclado Horizontal"
+                    android:textColor="#555555"
+                    style="@style/ImageButtonWillTech"
+                    />
+
+
+            </LinearLayout>
+
+
+            <TextView
+                android:id="@+id/textviewReset"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Resetar Teclado:"
+                android:textColor="@android:color/black"
+                android:layout_marginTop="20dp"
+                android:textAppearance="?android:attr/textAppearanceLarge"
+                android:layout_below="@+id/buttonsConfig"
+                />
+
+            <LinearLayout
+                android:layout_below="@+id/textviewReset"
+                android:orientation="horizontal"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="20dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <Button
+                    android:id="@+id/resetKVButton"
+                    android:layout_weight="1"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="Teclado Vertical"
+                    android:textColor="#555555"
+                    android:layout_marginRight="5dp"
+                    style="@style/ImageButtonWillTech"
+                    />
+
+                <Button
+                    android:id="@+id/resetKHButton"
+                    android:layout_weight="1"
+                    android:layout_width="0dp"
+                    android:layout_marginLeft="5dp"
+                    android:layout_height="wrap_content"
+                    android:text="Teclado Horizontal"
+                    android:textColor="#555555"
+                    style="@style/ImageButtonWillTech"
+                    />
+
+
+            </LinearLayout>
+
+
+
+
+
+
+
+        </RelativeLayout>
+
+    </ScrollView>
+
+
+
+
+
+</RelativeLayout>

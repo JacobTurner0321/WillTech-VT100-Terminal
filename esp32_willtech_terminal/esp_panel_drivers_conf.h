@@ -1,0 +1,39 @@
+/*
+ * ESP32_Display_Panel driver config for Elecrow DLE06235B (ST77922 QSPI).
+ * Place in sketch folder — Arduino ESP32 core 3.x picks this up automatically.
+ * Also copied by instalar_placa.bat into the library folder.
+ */
+#pragma once
+
+// *INDENT-OFF*
+
+#define ESP_PANEL_DRIVERS_BUS_USE_ALL (1)
+
+#define ESP_PANEL_DRIVERS_BUS_COMPILE_UNUSED_DRIVERS (1)
+
+/* Enable only the drivers used by this board (ST77922 + QSPI + GPIO backlight). */
+#define ESP_PANEL_DRIVERS_LCD_USE_ALL (0)
+#if !ESP_PANEL_DRIVERS_LCD_USE_ALL
+    #define ESP_PANEL_DRIVERS_LCD_USE_ST77922 (1)
+#endif
+
+#define ESP_PANEL_DRIVERS_LCD_COMPILE_UNUSED_DRIVERS (1)
+
+#define ESP_PANEL_DRIVERS_TOUCH_USE_ALL (0)
+
+#define ESP_PANEL_DRIVERS_TOUCH_COMPILE_UNUSED_DRIVERS (1)
+
+#define ESP_PANEL_DRIVERS_EXPANDER_USE_ALL (0)
+
+#define ESP_PANEL_DRIVERS_BACKLIGHT_USE_ALL (0)
+#if !ESP_PANEL_DRIVERS_BACKLIGHT_USE_ALL
+    #define ESP_PANEL_DRIVERS_BACKLIGHT_USE_SWITCH_GPIO (1)
+#endif
+
+#define ESP_PANEL_DRIVERS_BACKLIGHT_COMPILE_UNUSED_DRIVERS (1)
+
+#define ESP_PANEL_DRIVERS_CONF_FILE_VERSION_MAJOR 1
+#define ESP_PANEL_DRIVERS_CONF_FILE_VERSION_MINOR 2
+#define ESP_PANEL_DRIVERS_CONF_FILE_VERSION_PATCH 0
+
+// *INDENT-ON*

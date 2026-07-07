@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "712991362450",
+    "firebase_url": "https://terminalnanodev.firebaseio.com",
+    "project_id": "terminalnanodev",
+    "storage_bucket": "terminalnanodev.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:712991362450:android:4c8253d3ceaaffd4",
+        "android_client_info": {
+          "package_name": "ram.witerm"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "712991362450-tduepctko5mp1m16e4aie5qsi0b0olmt.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "ram.witerm",
+            "certificate_hash": "d40534ff7adf049651818d4dea39cf41ea383c34"
+          }
+        },
+        {
+          "client_id": "712991362450-h1b42f1fsld8mnad3o7vuk4nm5d1hja6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAFWt-BG1Qv0j_CYSYezZWOe_dyIcWv80Q"
+        }
+      ],
+      "services": {
+        "analytics_service": {
+          "status": 1
+        },
+        "appinvite_service": {
+          "status": 2,
+          "other_platform_oauth_client": [
+            {
+              "client_id": "712991362450-h1b42f1fsld8mnad3o7vuk4nm5d1hja6.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        },
+        "ads_service": {
+          "status": 2
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

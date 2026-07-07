@@ -1,0 +1,126 @@
+================================================================================
+  WillTech VT100 Terminal — Firmware v2.7.0
+  Como compilar e gravar na placa Elecrow ESP32-S3 3.5" (320x480)
+================================================================================
+
+IMPORTANTE — caminho curto
+--------------------------
+NÃO deixe o projeto em pastas muito longas (isso causa erro
+"board_config.h: No such file or directory").
+
+Extraia o ZIP assim:
+
+  C:\WillTech\esp32_willtech_terminal\
+
+Depois abra:
+
+  C:\WillTech\esp32_willtech_terminal\esp32_willtech_terminal.ino
+
+
+PASSO 0 — Extraia o ZIP completo
+--------------------------------
+Extraia para:  C:\WillTech\esp32_willtech_terminal\
+
+Abra:  LEIA-ME_PRIMEIRO.txt
+
+Execute:  verificar_arquivos.bat
+(se algum arquivo estiver [FALTA], o ZIP foi extraído incorretamente)
+
+
+PASSO 1 — Arduino IDE
+---------------------
+1. Instale Arduino IDE 2.x: https://www.arduino.cc/en/software
+2. Arquivo → Preferências → URLs adicionais de placas:
+   https://espressif.github.io/arduino-esp32/package_esp32_index.json
+3. Ferramentas → Placa → Gerenciador de placas → instale "esp32"
+   (Espressif, versão 3.0.x ou superior)
+
+
+PASSO 2 — Bibliotecas (obrigatório)
+-----------------------------------
+Sketch → Incluir Biblioteca → Gerenciar Bibliotecas
+
+Para ESP32 Arduino core 3.x (recomendado — ex.: 3.3.10):
+
+  1) lvgl ........................ versão 8.3.11  (NÃO use 9.x)
+  2) ESP32_Display_Panel ......... versão 1.0.x ou superior
+  3) ESP32_IO_Expander ........... versão 1.0.x (dependência)
+  4) esp-lib-utils ............... versão 0.2.x (dependência do item 2)
+
+Alternativa (core ESP32 2.x apenas):
+
+  1) lvgl 8.3.11
+  2) ESP32_Display_Panel 0.2.2 ou 0.2.5
+  3) ESP32_IO_Expander (dependência)
+
+  No Gerenciador de Bibliotecas, escolha a versão no menu antes de Instalar.
+
+
+PASSO 3 — Configuração da placa no display (OBRIGATÓRIO)
+--------------------------------------------------------
+Execute o arquivo instalar_placa.bat na pasta do projeto.
+Ele copia esp_panel_board_custom_conf.h e esp_panel_drivers_conf.h
+para a biblioteca ESP32_Display_Panel. Sem isso a tela pode ficar preta
+(driver ST77922 desabilitado) ou aparece erro de versao incompativel.
+
+Se preferir manualmente, copie:
+  esp32_willtech_terminal\esp_panel_board_custom_conf.h
+  esp32_willtech_terminal\esp_panel_drivers_conf.h
+para:
+  Documentos\Arduino\libraries\ESP32_Display_Panel\
+
+
+PASSO 4 — Configurar a placa no Arduino IDE
+-------------------------------------------
+Ferramentas:
+
+  Placa .................. ESP32S3 Dev Module
+  USB CDC On Boot ........ Enabled
+  CPU Frequency .......... 240MHz
+  Flash Size ............. 16MB (128Mb)
+  Partition Scheme ....... 16M Flash (3MB APP/9.9MB FATFS)
+  PSRAM .................. OPI PSRAM
+  Upload Speed ........... 921600
+  Porta .................. COMx (a porta da sua placa)
+
+
+PASSO 5 — Compilar e gravar
+---------------------------
+1. Conecte a placa no USB-C
+2. Abra esp32_willtech_terminal.ino
+3. Clique em Verificar (✓)
+4. Se compilar sem erros, clique em Carregar (→)
+
+
+Se ainda der erro
+-----------------
+1. Confirme que a pasta se chama exatamente:
+   esp32_willtech_terminal
+   e que TODOS os arquivos .cpp / .h estão DENTRO dela
+   (não abra só o .ino solto)
+
+2. Confirme lvgl 8.3.11 (não 9.x)
+
+3. Confirme que esp_panel_board_custom_conf.h foi copiado
+   para a pasta da biblioteca ESP32_Display_Panel
+
+4. Use caminho curto: C:\WillTech\esp32_willtech_terminal\
+
+5. Envie a mensagem completa da aba "Saída" (Output)
+   se precisar de suporte.
+
+
+O que mudou no v2.7.0
+---------------------
+- Corrigido display preto: driver ST77922 habilitado (esp_panel_drivers_conf.h)
+- Port LVGL oficial (callback QSPI + rounder + task dedicada)
+- Backlight GPIO41 forcado antes/depois do init da placa
+- Splash branco no boot (teste visual imediato)
+- WiFi/TCP nao bloqueia mais a interface na inicializacao
+
+O que mudou no v2.6.7
+---------------------
+- Corrigido #include Arduino.h em display_hal.cpp (erro Serial)
+- Inclui todas as correcoes da v2.6.6 (display QSPI + backlight)
+
+================================================================================

@@ -1,0 +1,241 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+                xmlns:tools="http://schemas.android.com/tools"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                tools:context="ram.witerm.ConfigurarActivity"
+                android:background="#F4F4F4"
+                android:padding="0dp">
+
+
+
+    <RelativeLayout
+
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+
+        android:layout_marginLeft="15dp"
+        android:layout_marginTop="0dp"
+        android:layout_marginRight="15dp"
+        android:layout_marginBottom="15dp">
+
+        <TextView
+            android:layout_marginTop="13dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textAppearance="?android:attr/textAppearanceLarge"
+            android:text="Configurações"
+            android:id="@+id/textView3"
+            android:textColor="@android:color/black"
+            android:textStyle="bold"
+            android:layout_alignParentTop="true"
+            android:layout_centerHorizontal="true" />
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/textView3"
+            android:layout_centerHorizontal="true"
+            android:id="@+id/llServidor"
+            android:layout_marginTop="5dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="15sp"
+                android:textAppearance="?android:attr/textAppearanceMedium"
+                android:text="Servidor:"
+                android:id="@+id/textView4"/>
+
+            <ram.witerm.CustomViews.IPEditText
+                android:id="@+id/servidorEditText"
+                android:layout_width="match_parent"
+                android:layout_height="30dp">
+
+
+            </ram.witerm.CustomViews.IPEditText>
+
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/llServidor"
+            android:layout_centerHorizontal="true"
+            android:id="@+id/llMicroTerminal"
+            android:layout_marginTop="5dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="15sp"
+                android:textAppearance="?android:attr/textAppearanceMedium"
+                android:text="Microterminal:"
+                android:id="@+id/textView_MicroTerminal"/>
+
+            <TextView
+                android:id="@+id/microTerminalIP"
+                android:layout_width="match_parent"
+                android:layout_height="30dp"
+                />
+
+
+        </LinearLayout>
+
+
+
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/llMicroTerminal"
+            android:layout_centerHorizontal="true"
+            android:id="@+id/llPorta"
+            android:layout_marginTop="5dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textAppearance="?android:attr/textAppearanceMedium"
+                android:textSize="15sp"
+                android:text="Porta:"
+                android:id="@+id/textView8"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="horizontal"
+                android:weightSum="1">
+
+                <EditText
+                    android:id="@+id/edPorta"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight=".40"
+                    android:inputType="number"
+                    android:maxLength="5"
+                    android:textSize="15sp" />
+
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/llDisplayMode"
+            android:layout_below="@+id/llPorta"
+            android:layout_alignParentLeft="true"
+            android:layout_alignParentStart="true">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="5dp"
+                android:textAppearance="?android:attr/textAppearanceMedium"
+                android:textSize="15sp"
+                android:text="Display:"
+                android:id="@+id/textViewDisplay"/>
+
+            <LinearLayout
+                android:orientation="horizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:layout_weight="1"
+                    android:id="@+id/configurar_activity_displayModeTextView"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginRight="20dp"
+                    android:text="Modo 1"
+                    />
+
+                <TextView
+                    android:layout_weight="1"
+                    android:id="@+id/configurar_activity_displayOrientationTextView"
+                    android:text="Vertical (20x4)"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+
+                <Button
+                    android:id="@+id/configurar_activity_configurarDisplayButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="30dp"
+                    android:textSize="12sp"
+                    android:text="Configurar display"
+                    android:textColor="#555555"
+                    />
+
+            </LinearLayout>
+
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/llDisplayMode"
+            android:layout_centerHorizontal="true"
+            android:id="@+id/llProtocolo"
+            android:layout_marginTop="5dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textAppearance="?android:attr/textAppearanceMedium"
+                android:text="Protocolo:"
+                android:textSize="15sp"
+                android:id="@+id/textView9"/>
+
+            <LinearLayout
+                android:orientation="horizontal"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:weightSum="1">
+
+                <Spinner
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:id="@+id/spProtocolo"/>
+
+            </LinearLayout>
+        </LinearLayout>
+
+
+
+
+
+        <Button
+            android:id="@+id/configKeyboardButton"
+            android:layout_below="@+id/llProtocolo"
+            android:layout_width="match_parent"
+            android:layout_marginTop="20dp"
+            android:layout_height="wrap_content"
+            android:text="Configurar Teclados"
+            android:textColor="#555555"
+            style="@style/ImageButtonWillTech"
+            />
+
+
+
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="SALVAR"
+            android:id="@+id/button17"
+            style="@style/ImageButtonWillTech"
+            android:layout_marginTop="10dp"
+
+            android:textColor="#555555"
+            android:layout_alignParentBottom="true"
+            android:onClick="OnClick_Salvar"/>
+    </RelativeLayout>
+
+
+</RelativeLayout>

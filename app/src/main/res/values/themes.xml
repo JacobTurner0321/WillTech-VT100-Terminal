@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+
+    <style name="WillTech" parent="android:Theme.Holo">
+
+        <item name="android:editTextBackground">@drawable/willtech_edit_text_holo_dark</item>
+
+        <item name="android:textColorHighlight">#99f4b655</item>
+        <item name="android:textSelectHandleLeft">@drawable/willtech_text_select_handle_left</item>
+        <item name="android:textSelectHandleRight">@drawable/willtech_text_select_handle_right</item>
+        <item name="android:textSelectHandle">@drawable/willtech_text_select_handle_middle</item>
+
+        <item name="android:buttonStyle">@style/ButtonWillTech</item>
+
+        <item name="android:imageButtonStyle">@style/ImageButtonWillTech</item>
+
+        <item name="android:dropDownSpinnerStyle">@style/SpinnerWillTech</item>
+
+        <item name="android:listChoiceBackgroundIndicator">@drawable/willtech_list_selector_holo_dark</item>
+
+        <item name="android:activatedBackgroundIndicator">@drawable/willtech_activated_background_holo_dark</item>
+
+    </style>
+
+
+</resources>
